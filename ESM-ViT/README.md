@@ -1,8 +1,8 @@
 # ESM-ViT: Essential Subspace Merging for Vision Transformers
 
-**ESM (Essential Subspace Merging)** is a training-free method that merges multiple finetuned ViT models into a single multi-task model via PCA decomposition of output activation displacements.
+**ESM (Static Essential Subspace Merging)** is a training-free method that merges multiple finetuned ViT models into a single multi-task model via PCA decomposition of output activation displacements.
 
-**ESM++** extends ESM with lightweight LoRA residual experts and per-sample dynamic routing for higher accuracy.
+**ESM++ (Dynamic Essential Subspace Merging)** extends ESM with lightweight LoRA residual experts and per-sample dynamic routing for higher accuracy.
 
 ---
 
