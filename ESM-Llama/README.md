@@ -5,7 +5,7 @@ task-specific LLMs into a single multi-task model, using only a few unlabeled pr
 samples. **ESM++** extends it with per-sample dynamic routing: a lightweight mixture
 of low-rank experts on top of the ESM base.
 
-The five MergeBench domain experts are: `instruction`, `math`, `coding`, `safety`,
+The five MergeBench domain experts are: `instruction-following`, `mathematics`, `coding`, `safety`,
 `multilingual` (base model `meta-llama/Llama-3.2-3B`).
 
 ---
